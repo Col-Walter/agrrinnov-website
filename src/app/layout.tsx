@@ -1,20 +1,5 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Outfit } from "next/font/google";
 import "./globals.css";
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  variable: "--font-jakarta",
-  display: "swap",
-});
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  variable: "--font-outfit",
-  display: "swap",
-});
 
 const BASE_URL = "https://agrinnov.tech";
 
@@ -101,9 +86,15 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${jakarta.variable} ${outfit.variable} scroll-smooth overflow-x-hidden`}
+      className="scroll-smooth overflow-x-hidden"
     >
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+          rel="stylesheet"
+        />
         {/* ── JSON-LD : Organisation ─────────────────────────────── */}
         <script
           type="application/ld+json"
