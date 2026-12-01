@@ -45,27 +45,18 @@ export const metadata: Metadata = {
     "soil analysis benin",
   ],
 
-  /* ── Canonical & Alternate ─────────────────────────────────────── */
-  alternates: {
-    canonical: BASE_URL,
-    languages: {
-      "fr-BJ": BASE_URL,
-      "fr": BASE_URL,
-    },
-  },
-
   /* ── OpenGraph ─────────────────────────────────────────────────── */
   openGraph: {
     title: "Agrinnov — L'innovation au cœur de l'agriculture de demain",
     description:
       "Hub d'agriculture intelligente au Bénin : analyse de sol (DiARIS), incubateur agropreneurs (FARE) et conseil en agro-management (Advisory).",
-    url: BASE_URL,
+    url: `${BASE_URL}/`,
     siteName: "Agrinnov",
     type: "website",
     locale: "fr_BJ",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/logo_principal.png",
         width: 1200,
         height: 630,
         alt: "Agrinnov — Agriculture intelligente au Bénin",
@@ -79,7 +70,7 @@ export const metadata: Metadata = {
     title: "Agrinnov — L'innovation au cœur de l'agriculture de demain",
     description:
       "DiARIS · FARE · Advisory — Les 3 piliers de l'agriculture intelligente au Bénin.",
-    images: ["/images/og-image.png"],
+    images: ["/images/logo_principal.png"],
   },
 
   /* ── Robots ────────────────────────────────────────────────────── */
@@ -97,13 +88,8 @@ export const metadata: Metadata = {
 
   /* ── Icônes ────────────────────────────────────────────────────── */
   icons: {
-    icon: "/images/favicon.ico",
-    apple: "/images/apple-touch-icon.png",
-  },
-
-  /* ── Vérification Google Search Console ────────────────────────── */
-  verification: {
-    google: "VOTRE_CODE_DE_VERIFICATION_GOOGLE", // Remplacez par le code fourni par Google Search Console si nécessaire
+    icon: "/favicon.ico",
+    apple: "/images/logo_icone.png",
   },
 };
 
@@ -155,7 +141,7 @@ export default function RootLayout({
                       name: "DiARIS",
                       description:
                         "Solution d'agronomie de précision : analyse de sol par spectrométrie NIR et recommandations sur mesure.",
-                      url: `${BASE_URL}/diaris`,
+                      url: `${BASE_URL}/diaris/`,
                     },
                   },
                   {
@@ -165,7 +151,7 @@ export default function RootLayout({
                       name: "FARE",
                       description:
                         "Programme d'incubation pratique pour les jeunes agropreneurs au Bénin.",
-                      url: `${BASE_URL}/fare`,
+                      url: `${BASE_URL}/fare/`,
                     },
                   },
                   {
@@ -175,7 +161,7 @@ export default function RootLayout({
                       name: "Advisory",
                       description:
                         "Conseil en agro-management, ingénierie d'affaires et pilotage stratégique.",
-                      url: `${BASE_URL}/advisory`,
+                      url: `${BASE_URL}/advisory/`,
                     },
                   },
                 ],

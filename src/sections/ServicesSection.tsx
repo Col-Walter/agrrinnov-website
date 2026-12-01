@@ -113,7 +113,7 @@ const services = [
     features: ["Analyse de sol rapide", "Recommandations sur mesure", "Régénération des terres", "Diagnostic accessible"],
     color: "#1FA34A",
     gradient: "linear-gradient(135deg,#1FA34A,#27C55B)",
-    href: "/diaris",
+    href: "/diaris/",
   },
   {
     tag: "02",
@@ -124,7 +124,7 @@ const services = [
     features: ["Pratique de terrain immersive", "Transfert de fiches techniques", "Réseau Alumni solidaire", "Filières à haute valeur"],
     color: "#FFC107",
     gradient: "linear-gradient(135deg,#FFC107,#FFD54F)",
-    href: "/fare",
+    href: "/fare/",
     isCenter: true,
   },
   {
@@ -136,7 +136,7 @@ const services = [
     features: ["Ingénierie d'affaires", "Pilotage stratégique", "Rentabilité sécurisée", "Exigences du marché"],
     color: "#FF6A00",
     gradient: "linear-gradient(135deg,#FF6A00,#FF8534)",
-    href: "/advisory",
+    href: "/advisory/",
   },
 ];
 

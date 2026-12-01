@@ -5,7 +5,7 @@ import ServiceHero from "@/components/ServiceHero";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import ScrollReveal from "@/components/ScrollReveal";
 
-const PAGE_URL = "https://agrinnov.tech/fare";
+const PAGE_URL = "https://agrinnov.tech/fare/";
 
 export const metadata: Metadata = {
   title: "Programme FARE — Incubateur Agropreneurs au Bénin",
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     type: "website",
     locale: "fr_BJ",
-    images: [{ url: "/images/og-fare.png", width: 1200, height: 630, alt: "Programme FARE — Incubateur Agropreneurs" }],
+    images: [{ url: "/images/logo_principal.png", width: 1200, height: 630, alt: "Programme FARE — Incubateur Agropreneurs" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Programme FARE — Incubateur Agropreneurs | Agrinnov",
     description: "Formation terrain, transfert de compétences et réseau Alumni pour agropreneurs au Bénin.",
-    images: ["/images/og-fare.png"],
+    images: ["/images/logo_principal.png"],
   },
 };
 
@@ -144,7 +144,7 @@ export default function FarePage() {
                 <p className="text-[#8A8A8A] text-lg mb-8 max-w-lg mx-auto">
                   Passez du projet théorique à l&apos;exploitation agricole structurée et rentable grâce à notre accompagnement pratique.
                 </p>
-                <a href="/#contact?service=fare"
+                <a href="/?service=fare#contact"
                   className="inline-flex px-8 py-4 rounded-full text-sm font-semibold transition-all hover:scale-105"
                   style={{ background: "linear-gradient(135deg,#FFC107,#FFD54F)", color: "#111111", fontFamily: "var(--font-jakarta)" }}>
                   S&apos;inscrire / Demander des infos

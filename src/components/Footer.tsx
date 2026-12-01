@@ -33,9 +33,9 @@ const navLinks = [
 ];
 
 const serviceLinks = [
-  { label: "DiARIS", href: "/diaris", color: "#1FA34A" },
-  { label: "FARE", href: "/fare", color: "#FFC107" },
-  { label: "Advisory", href: "/advisory", color: "#FF6A00" },
+  { label: "DiARIS", href: "/diaris/", color: "#1FA34A" },
+  { label: "FARE", href: "/fare/", color: "#FFC107" },
+  { label: "Advisory", href: "/advisory/", color: "#FF6A00" },
 ];
 
 export default function Footer() {
@@ -145,7 +145,7 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-4">
               <a
-                href="/mentions-legales"
+                href="/mentions-legales/"
                 onClick={(e) => {
                   e.preventDefault();
                   setLegalOpen(true);
@@ -156,7 +156,7 @@ export default function Footer() {
                 Mentions légales
               </a>
               <a
-                href="/politique-de-confidentialite"
+                href="/politique-de-confidentialite/"
                 onClick={(e) => {
                   e.preventDefault();
                   setPrivacyOpen(true);

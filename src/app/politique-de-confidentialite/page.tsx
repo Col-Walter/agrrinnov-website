@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     locale: "fr_BJ",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/logo_principal.png",
         width: 1200,
         height: 630,
         alt: "Agrinnov — Politique de Confidentialité",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: "Politique de Confidentialité — Agrinnov",
     description:
       "Engagement d'Agrinnov pour la protection et la confidentialité de vos données personnelles et agronomiques.",
-    images: ["/images/og-image.png"],
+    images: ["/images/logo_principal.png"],
   },
 };
 
@@ -110,7 +110,7 @@ export default function PrivacyPolicyPage() {
           <ShareBar
             pageUrl={PAGE_URL}
             pageTitle="Politique de Confidentialité — Agrinnov"
-            alternateSlug="/mentions-legales"
+            alternateSlug="/mentions-legales/"
             alternateLabel="Mentions Légales & CGU"
           />
 

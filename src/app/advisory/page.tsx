@@ -5,7 +5,7 @@ import ServiceHero from "@/components/ServiceHero";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import ScrollReveal from "@/components/ScrollReveal";
 
-const PAGE_URL = "https://agrinnov.tech/advisory";
+const PAGE_URL = "https://agrinnov.tech/advisory/";
 
 export const metadata: Metadata = {
   title: "Advisory — Conseil Stratégique en Agro-Management",
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     type: "website",
     locale: "fr_BJ",
-    images: [{ url: "/images/og-advisory.png", width: 1200, height: 630, alt: "Advisory — Conseil en Agro-Management" }],
+    images: [{ url: "/images/logo_principal.png", width: 1200, height: 630, alt: "Advisory — Conseil en Agro-Management" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Advisory — Conseil en Agro-Management | Agrinnov",
     description: "Ingénierie d'affaires, pilotage stratégique et rentabilité pour vos projets agricoles au Bénin.",
-    images: ["/images/og-advisory.png"],
+    images: ["/images/logo_principal.png"],
   },
 };
 
@@ -173,7 +173,7 @@ export default function AdvisoryPage() {
                   rentabilité de marché.
                 </p>
                 <a
-                  href="/#contact?service=advisory"
+                  href="/?service=advisory#contact"
                   className="inline-flex px-8 py-4 rounded-full text-sm font-semibold text-white transition-all hover:scale-105"
                   style={{
                     background: "linear-gradient(135deg,#FF6A00,#FF8534)",

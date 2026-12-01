@@ -5,7 +5,7 @@ import ServiceHero from "@/components/ServiceHero";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import ScrollReveal from "@/components/ScrollReveal";
 
-const PAGE_URL = "https://agrinnov.tech/diaris";
+const PAGE_URL = "https://agrinnov.tech/diaris/";
 
 export const metadata: Metadata = {
   title: "DiARIS — Agronomie de Précision & Analyse de Sol",
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     type: "website",
     locale: "fr_BJ",
-    images: [{ url: "/images/og-diaris.png", width: 1200, height: 630, alt: "DiARIS — Agronomie de précision" }],
+    images: [{ url: "/images/logo_principal.png", width: 1200, height: 630, alt: "DiARIS — Agronomie de précision" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "DiARIS — Agronomie de Précision | Agrinnov",
     description: "Analyse de sol NIR, diagnostics rapides et recommandations sur mesure.",
-    images: ["/images/og-diaris.png"],
+    images: ["/images/logo_principal.png"],
   },
 };
 
@@ -166,7 +166,7 @@ function CtaBanner({ title, subtitle, cta, color, gradient }: { title: string; s
             <h2 className="font-[family-name:var(--font-jakarta)] font-bold text-3xl text-white mb-4">{title}</h2>
             <p className="text-[#8A8A8A] text-lg mb-8 max-w-lg mx-auto">{subtitle}</p>
             <a
-              href="/#contact?service=diaris"
+              href="/?service=diaris#contact"
               className="inline-flex px-8 py-4 rounded-full text-sm font-[family-name:var(--font-jakarta)] font-semibold text-white transition-all duration-200 hover:scale-105"
               style={{ background: gradient }}
             >

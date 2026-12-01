@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     locale: "fr_BJ",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/logo_principal.png",
         width: 1200,
         height: 630,
         alt: "Agrinnov — Mentions Légales & CGU",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: "Mentions Légales & CGU — Agrinnov",
     description:
       "Mentions légales, conditions d'utilisation et informations d'enregistrement RCCM d'Agrinnov.",
-    images: ["/images/og-image.png"],
+    images: ["/images/logo_principal.png"],
   },
 };
 
@@ -109,7 +109,7 @@ export default function LegalNoticesPage() {
           <ShareBar
             pageUrl={PAGE_URL}
             pageTitle="Mentions Légales & CGU — Agrinnov"
-            alternateSlug="/politique-de-confidentialite"
+            alternateSlug="/politique-de-confidentialite/"
             alternateLabel="Politique de Confidentialité"
           />
 

@@ -113,6 +113,6 @@ export const privacySections: Section[] = [
 ];
 
 export const legalTabs: Tab[] = [
-  { id: "mentions-legales", label: "Mentions légales & CGU", slug: "/mentions-legales", sections: legalSections },
-  { id: "confidentialite", label: "Politique de confidentialité", slug: "/politique-de-confidentialite", sections: privacySections },
+  { id: "mentions-legales", label: "Mentions légales & CGU", slug: "/mentions-legales/", sections: legalSections },
+  { id: "confidentialite", label: "Politique de confidentialité", slug: "/politique-de-confidentialite/", sections: privacySections },
 ];
