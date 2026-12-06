@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ServiceHero from "@/components/ServiceHero";
@@ -97,9 +98,9 @@ export default function FarePage() {
             </ScrollReveal>
             <ScrollReveal delay={150} className="flex-[2]">
               <div className="rounded-2xl border border-[#2E2E2E] p-8 flex flex-col gap-6" style={{ background: "#1A1A1A" }}>
-                <AnimatedCounter end={10}  suffix="+"  label={"Élèves & Agropreneurs formés"} color="#FFC107" />
+                <AnimatedCounter end={10} suffix="+" label={"Élèves & Agropreneurs formés"} color="#FFC107" />
                 <div className="h-px bg-[#2E2E2E]" />
-                <AnimatedCounter end={100} suffix="%" label={"Pratique immersive sur site"}   color="#FFC107" />
+                <AnimatedCounter end={100} suffix="%" label={"Pratique immersive sur site"} color="#FFC107" />
                 <div className="h-px bg-[#2E2E2E]" />
                 <div className="text-center">
                   <p className="text-xs text-[#8A8A8A] mb-2">Réseau Partenarial</p>
@@ -140,15 +141,26 @@ export default function FarePage() {
             <ScrollReveal>
               <div className="rounded-[32px] border p-10 md:p-14 text-center"
                 style={{ background: "linear-gradient(135deg,#1A1A1A,rgba(255,193,7,0.06))", borderColor: "rgba(255,193,7,0.3)" }}>
-                <h2 className="font-[family-name:var(--font-jakarta)] font-bold text-3xl text-white mb-4">Rejoignez la prochaine cohorte FARE</h2>
+                <h2 className="font-[family-name:var(--font-jakarta)] font-bold text-3xl text-white mb-4">Rejoignez la prochaine cohorte FARE (Février 2027)</h2>
                 <p className="text-[#8A8A8A] text-lg mb-8 max-w-lg mx-auto">
                   Passez du projet théorique à l&apos;exploitation agricole structurée et rentable grâce à notre accompagnement pratique.
                 </p>
-                <a href="/?service=fare#contact"
-                  className="inline-flex px-8 py-4 rounded-full text-sm font-semibold transition-all hover:scale-105"
-                  style={{ background: "linear-gradient(135deg,#FFC107,#FFD54F)", color: "#111111", fontFamily: "var(--font-jakarta)" }}>
-                  S&apos;inscrire / Demander des infos
-                </a>
+                <div className="flex flex-wrap items-center justify-center gap-4">
+                  <Link
+                    href="/fare/inscription/"
+                    className="inline-flex px-8 py-4 rounded-full text-sm font-semibold transition-all hover:scale-105"
+                    style={{ background: "linear-gradient(135deg,#FFC107,#FFD54F)", color: "#111111", fontFamily: "var(--font-jakarta)" }}
+                  >
+                    Rejoindre la cohorte Février 2027 →
+                  </Link>
+                  <Link
+                    href="/?service=fare#contact"
+                    className="inline-flex px-7 py-4 rounded-full text-sm font-semibold text-[#CCCCCC] bg-[#242424] border border-[#2E2E2E] hover:border-[#FFC107]/50 hover:text-white transition-all"
+                    style={{ fontFamily: "var(--font-jakarta)" }}
+                  >
+                    Demander des infos
+                  </Link>
+                </div>
               </div>
             </ScrollReveal>
           </div>

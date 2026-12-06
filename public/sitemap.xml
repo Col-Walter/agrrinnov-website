@@ -27,6 +27,14 @@
   </url>
 
   <url>
+    <loc>https://agrinnov.tech/fare/inscription/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agrinnov.tech/fare/inscription/"/>
+  </url>
+
+  <url>
     <loc>https://agrinnov.tech/advisory/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
