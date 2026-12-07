@@ -13,8 +13,8 @@ const faqs: FaqItem[] = [
     a: "Non. Le programme est conçu aussi bien pour les porteurs de projets débutants que pour les producteurs qui souhaitent structurer et rentabiliser une exploitation existante. L'immersion démarre par les fondamentaux terrain.",
   },
   {
-    q: "Où se déroulent les sessions pratiques ?",
-    a: "Les 4 sessions d'immersion pratique se tiennent à Abomey-Calavi (site IITA) entre février et mars 2027, et sont au choix selon votre disponibilité, encadrées par des praticiens et experts agronomes.",
+    q: "Où se déroulent les sessions pratiques et est-ce accessible depuis Cotonou ?",
+    a: "Les 4 sessions d'immersion pratique se tiennent à Abomey-Calavi (site IITA), facilement accessible depuis Cotonou, Allada, Ouidah, Sèmè-Podji et Porto-Novo. Elles ont lieu entre février et mars 2027, au choix selon votre disponibilité.",
   },
   {
     q: "Quelle filière agricole est couverte pour cette cohorte ?",

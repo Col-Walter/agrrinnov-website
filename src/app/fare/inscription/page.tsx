@@ -7,21 +7,33 @@ import { FareFaqAccordion, FareOrderForm } from "@/components/FareSalesInteracti
 const PAGE_URL = "https://agrinnov.tech/fare/inscription/";
 
 export const metadata: Metadata = {
-  title: "Rejoindre le Programme FARE — Culture de Gingembre | Cohorte Février 2027",
+  title: "Formation Culture de Gingembre à Abomey-Calavi (Bénin) | FARE",
   description:
-    "Cohorte Février – Mars 2027 (4 sessions) à Abomey-Calavi (IITA) : maîtrisez la culture de gingembre sur le terrain. Tarif 11 000 FCFA payable en 3 tranches (3 000 / 4 000 / 4 000 F).",
+    "Formation pratique en culture de gingembre au Sud-Bénin (Abomey-Calavi, IITA). 4 sessions au choix en fév.-mars 2027, fiches techniques incluses. 11 000 FCFA.",
   keywords: [
-    "inscription programme FARE",
-    "formation culture gingembre bénin",
-    "IITA Abomey-Calavi formation agricole",
-    "incubateur agropreneurs bénin",
-    "Agrinnov FARE février 2027",
+    "culture du gingembre au bénin",
+    "formation culture de gingembre bénin",
+    "formation agricole abomey calavi",
+    "formation agricole cotonou",
+    "formation pratique agriculture sud bénin",
+    "IITA abomey calavi formation agricole",
+    "devenir agropreneur au bénin",
+    "itinéraire technique gingembre",
+    "incubateur agricole bénin",
+    "agrobusiness bénin",
+    "Programme FARE Agrinnov",
   ],
-  alternates: { canonical: PAGE_URL },
+  alternates: {
+    canonical: PAGE_URL,
+    languages: {
+      "fr-BJ": PAGE_URL,
+      "fr": PAGE_URL,
+    },
+  },
   openGraph: {
-    title: "Programme FARE — Passez du projet à l'exploitation rentable | Agrinnov",
+    title: "Formation Culture de Gingembre à Abomey-Calavi (Bénin) — Programme FARE",
     description:
-      "Immersion terrain, fiches techniques prêtes à l'emploi, gestion entrepreneuriale et réseau Alumni au Bénin.",
+      "Maîtrisez la culture de gingembre sur le terrain à Abomey-Calavi (IITA). 4 sessions au choix (fév.-mars 2027), fiches techniques incluses. 11 000 FCFA en 3 tranches.",
     url: PAGE_URL,
     type: "website",
     locale: "fr_BJ",
@@ -30,31 +42,110 @@ export const metadata: Metadata = {
         url: "/images/logo_principal.png",
         width: 1200,
         height: 630,
-        alt: "Programme FARE — Agrinnov",
+        alt: "Formation Culture de Gingembre — Programme FARE Agrinnov Bénin",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Programme FARE — Formation & Incubation Agropreneurs | Agrinnov",
+    title: "Formation Culture de Gingembre à Abomey-Calavi | Programme FARE",
     description:
-      "Immersion terrain, fiches techniques et accompagnement entrepreneurial pour sécuriser votre projet agricole.",
+      "4 sessions pratiques au choix (fév.-mars 2027) à Abomey-Calavi (IITA). 11 000 FCFA payable en 3 tranches.",
     images: ["/images/logo_principal.png"],
   },
 };
 
-const jsonLd = {
+const jsonLdCourse = {
   "@context": "https://schema.org",
   "@type": "Course",
-  name: "Programme FARE — Formation et Accompagnement à la Réussite Entrepreneuriat Agricole",
+  name: "Formation Pratique Culture de Gingembre — Programme FARE",
   description:
-    "Incubateur pratique pour agropreneurs au Bénin : immersion terrain, transfert de fiches techniques, outils de gestion et réseau Alumni.",
+    "Formation pratique et incubation agricole au Sud-Bénin (Abomey-Calavi, IITA) dédiée à la culture de gingembre : 4 sessions au choix entre février et mars 2027, fiches techniques, itinéraires culturaux et réseau Alumni.",
   url: PAGE_URL,
+  inLanguage: "fr",
   provider: {
     "@type": "Organization",
     name: "Agrinnov",
     url: "https://agrinnov.tech/",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Godomey, Tankpè",
+      addressLocality: "Abomey-Calavi",
+      addressCountry: "BJ",
+    },
   },
+  offers: {
+    "@type": "Offer",
+    price: "11000",
+    priceCurrency: "XOF",
+    availability: "https://schema.org/InStock",
+    url: PAGE_URL,
+  },
+  hasCourseInstance: {
+    "@type": "CourseInstance",
+    courseMode: "onsite",
+    startDate: "2027-02",
+    endDate: "2027-03",
+    location: {
+      "@type": "Place",
+      name: "Site IITA — Abomey-Calavi",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Abomey-Calavi",
+        addressRegion: "Atlantique",
+        addressCountry: "BJ",
+      },
+    },
+  },
+};
+
+const jsonLdBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Accueil", item: "https://agrinnov.tech/" },
+    { "@type": "ListItem", position: 2, name: "Programme FARE", item: "https://agrinnov.tech/fare/" },
+    { "@type": "ListItem", position: 3, name: "Formation Culture de Gingembre", item: PAGE_URL },
+  ],
+};
+
+const jsonLdFaq = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Faut-il déjà avoir une ferme ou une formation agricole pour rejoindre FARE ?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Non. Le programme est conçu aussi bien pour les porteurs de projets débutants que pour les producteurs qui souhaitent structurer et rentabiliser une exploitation existante.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Où se déroulent les sessions pratiques et est-ce accessible depuis Cotonou ?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Les 4 sessions d'immersion pratique se tiennent à Abomey-Calavi (site IITA), facilement accessible depuis Cotonou, Allada, Ouidah, Sèmè-Podji et Porto-Novo, entre février et mars 2027, au choix selon votre disponibilité.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Quelle filière agricole est couverte pour cette cohorte ?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "La cohorte de Février 2027 est dédiée à la culture de gingembre : préparation du sol, choix des semences, itinéraires culturaux, gestion des coûts et rentabilité.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Quel est le tarif et comment payer ?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Le tarif complet du programme est de 11 000 FCFA, payable en 3 tranches : 3 000 F à l'inscription, puis 4 000 F et 4 000 F.",
+      },
+    },
+  ],
 };
 
 const threeLayers = [
@@ -198,7 +289,15 @@ export default function FareInscriptionPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdCourse) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
       />
 
       {/* Minimal distraction-free funnel header */}
@@ -255,6 +354,26 @@ export default function FareInscriptionPage() {
           <div className="relative max-w-[1200px] mx-auto px-6 md:px-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7">
+                <nav aria-label="Fil d'Ariane" className="mb-4">
+                  <ol className="flex flex-wrap items-center gap-2 text-xs text-[#8A8A8A] font-[family-name:var(--font-jakarta)]">
+                    <li>
+                      <Link href="/" className="hover:text-white transition-colors">
+                        Accueil
+                      </Link>
+                    </li>
+                    <li>/</li>
+                    <li>
+                      <Link href="/fare/" className="hover:text-white transition-colors">
+                        Programme FARE
+                      </Link>
+                    </li>
+                    <li>/</li>
+                    <li className="text-[#FFC107] font-medium" aria-current="page">
+                      Culture de Gingembre · Sud-Bénin
+                    </li>
+                  </ol>
+                </nav>
+
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#FFC107]/40 bg-[#FFC107]/10 text-[#FFC107] text-xs font-[family-name:var(--font-jakarta)] font-semibold tracking-wider uppercase mb-6">
                   <span className="w-2 h-2 rounded-full bg-[#FFC107]" />
                   Incubateur Pratique · Programme FARE by Agrinnov
@@ -529,8 +648,8 @@ export default function FareInscriptionPage() {
               <p className="text-xs font-semibold text-[#FFC107] tracking-[3px] uppercase mb-3">
                 Pour qui ?
               </p>
-              <h2 className="font-[family-name:var(--font-jakarta)] font-extrabold text-3xl md:text-4xl text-white">
-                À qui s&apos;adresse le Programme FARE ?
+              <h2 className="font-[family-name:var(--font-jakarta)] font-extrabold text-3xl md:text-4xl text-white mb-4">
+                À qui s&apos;adresse cette formation agricole au Sud-Bénin ?
               </h2>
             </ScrollReveal>
 
@@ -747,7 +866,7 @@ export default function FareInscriptionPage() {
                 Questions fréquentes
               </p>
               <h2 className="font-[family-name:var(--font-jakarta)] font-extrabold text-3xl text-white">
-                Tout savoir avant de rejoindre FARE
+                Tout savoir sur la formation gingembre à Abomey-Calavi (IITA)
               </h2>
             </ScrollReveal>
 
