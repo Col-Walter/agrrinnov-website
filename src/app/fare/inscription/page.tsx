@@ -62,7 +62,7 @@ const threeLayers = [
     num: "01",
     badge: "SAVOIR-FAIRE TERRAIN",
     title: "Immersion Pratique à Abomey-Calavi (IITA)",
-    desc: "Vous ne restez pas derrière un bureau. Sur 4 sessions entre février et mars 2027, vous pratiquez directement à Abomey-Calavi (IITA) sur la culture de gingembre.",
+    desc: "Vous ne restez pas derrière un bureau. Parmi 4 sessions pratiques au choix selon votre disponibilité (février – mars 2027), vous pratiquez directement à Abomey-Calavi (IITA) sur la culture de gingembre.",
     color: "#1FA34A",
     points: [
       "Gestes techniques réels supervisés par des praticiens",
@@ -86,7 +86,7 @@ const threeLayers = [
     num: "03",
     badge: "ÉCOSYSTÈME & DURABILITÉ",
     title: "Entrepreneuriat & Réseau Alumni Solidaire",
-    desc: "L'isolement tue les jeunes fermes. Vous intégrez un réseau actif d'anciens (Arsène A., Michel H., Yonath D., Lacatus D.), d'experts et de partenaires.",
+    desc: "L'isolement tue les jeunes fermes. Vous intégrez un réseau actif d'anciens, d'experts et de partenaires.",
     color: "#FF6A00",
     points: [
       "Mise en relation directe avec l'écosystème Agrinnov",
@@ -104,8 +104,8 @@ const flowSteps = [
   },
   {
     num: "02",
-    title: "4 Sessions Terrain (Fév. – Mars 2027)",
-    desc: "Vous participez aux 4 sessions pratiques à Abomey-Calavi (IITA) dédiées à la culture de gingembre.",
+    title: "Sessions Terrain au choix (Fév. – Mars 2027)",
+    desc: "4 sessions pratiques sont proposées à Abomey-Calavi (IITA) sur la culture de gingembre : vous choisissez selon votre disponibilité.",
   },
   {
     num: "03",
@@ -144,9 +144,9 @@ const targetProfiles = [
 
 const includedItems = [
   {
-    category: "FORMATION (4 SESSIONS)",
+    category: "FORMATION (4 SESSIONS AU CHOIX)",
     title: "Immersion pratique à Abomey-Calavi (IITA) — Février à Mars 2027",
-    detail: "Apprentissage par le geste dédié à la filière culture de gingembre",
+    detail: "4 sessions pratiques au choix selon votre disponibilité, dédiées à la culture de gingembre",
   },
   {
     category: "OUTILS",
@@ -269,7 +269,7 @@ export default function FareInscriptionPage() {
                 </h1>
 
                 <p className="text-lg text-[#CCCCCC] leading-relaxed mb-8 max-w-2xl">
-                  Cohorte de <strong className="text-white">Février – Mars 2027 (4 sessions)</strong> à <strong className="text-white">Abomey-Calavi (IITA)</strong> dédiée à la <strong className="text-[#FFC107]">culture de gingembre</strong>. Maîtrisez la pratique terrain, repartez avec vos fiches techniques et sécurisez votre capital dès le premier cycle.
+                  Cohorte de <strong className="text-white">Février – Mars 2027 (4 sessions au choix selon votre disponibilité)</strong> à <strong className="text-white">Abomey-Calavi (IITA)</strong> dédiée à la <strong className="text-[#FFC107]">culture de gingembre</strong>. Maîtrisez la pratique terrain, repartez avec vos fiches techniques et sécurisez votre capital dès le premier cycle.
                 </p>
 
                 <ul className="flex flex-col gap-3 mb-9 text-sm md:text-base text-[#CCCCCC]">
@@ -277,7 +277,7 @@ export default function FareInscriptionPage() {
                     <span className="w-5 h-5 rounded-full bg-[#1FA34A]/20 text-[#27C55B] flex items-center justify-center text-xs font-bold shrink-0">
                       ✓
                     </span>
-                    4 sessions pratiques à Abomey-Calavi (IITA) entre février et mars 2027
+                    4 sessions pratiques au choix (selon votre disponibilité) à Abomey-Calavi (IITA)
                   </li>
                   <li className="flex items-center gap-3">
                     <span className="w-5 h-5 rounded-full bg-[#1FA34A]/20 text-[#27C55B] flex items-center justify-center text-xs font-bold shrink-0">
@@ -353,7 +353,7 @@ export default function FareInscriptionPage() {
                   <div className="flex flex-col gap-3 mb-6">
                     <div className="flex items-center justify-between text-sm py-2 border-b border-[#2E2E2E]/60">
                       <span className="text-[#8A8A8A]">Calendrier</span>
-                      <span className="font-semibold text-[#FFC107]">Fév. – Mars 2027 (4 sessions)</span>
+                      <span className="font-semibold text-[#FFC107]">Fév. – Mars 2027 (4 sessions au choix)</span>
                     </div>
                     <div className="flex items-center justify-between text-sm py-2 border-b border-[#2E2E2E]/60">
                       <span className="text-[#8A8A8A]">Filière</span>
@@ -711,7 +711,7 @@ export default function FareInscriptionPage() {
                   Réservez votre place pour la cohorte Gingembre
                 </h2>
                 <p className="text-sm md:text-base text-[#8A8A8A] max-w-xl mx-auto mb-6">
-                  4 sessions pratiques à Abomey-Calavi (IITA) entre février et mars 2027.
+                  4 sessions pratiques au choix selon votre disponibilité à Abomey-Calavi (IITA) entre février et mars 2027.
                 </p>
 
                 <div className="rounded-2xl border border-[#FFC107]/30 bg-[#111111] p-5 mb-8 max-w-lg mx-auto">

@@ -14,7 +14,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: "Où se déroulent les sessions pratiques ?",
-    a: "Les 4 sessions d'immersion pratique se tiennent à Abomey-Calavi (site IITA), entre février et mars 2027, encadrées par des praticiens et experts agronomes.",
+    a: "Les 4 sessions d'immersion pratique se tiennent à Abomey-Calavi (site IITA) entre février et mars 2027, et sont au choix selon votre disponibilité, encadrées par des praticiens et experts agronomes.",
   },
   {
     q: "Quelle filière agricole est couverte pour cette cohorte ?",
@@ -26,7 +26,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: "Quel est le tarif et comment payer ?",
-    a: "Le tarif complet du programme (4 sessions entre février et mars 2027 à Abomey-Calavi, IITA) est de 11 000 FCFA, payable en 3 tranches : 3 000 F à l'inscription, puis 4 000 F et 4 000 F. Remplissez le formulaire ci-dessus pour réserver votre place.",
+    a: "Le tarif complet du programme (4 sessions au choix selon votre disponibilité entre février et mars 2027 à Abomey-Calavi, IITA) est de 11 000 FCFA, payable en 3 tranches : 3 000 F à l'inscription, puis 4 000 F et 4 000 F. Remplissez le formulaire ci-dessus pour réserver votre place.",
   },
 ];
 
