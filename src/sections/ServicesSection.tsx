@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 
 interface ServiceCardProps {
@@ -166,6 +167,39 @@ export default function ServicesSection() {
             <ServiceCard key={s.tag} {...s} delay={i * 150} />
           ))}
         </div>
+
+        {/* Highlighted Cohort Banner (Internal SEO Link) */}
+        <ScrollReveal delay={200} className="mt-10">
+          <div
+            className="rounded-2xl border p-6 md:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4"
+            style={{
+              background: "linear-gradient(135deg, #1A1A1A, rgba(255, 193, 7, 0.08))",
+              borderColor: "rgba(255, 193, 7, 0.35)",
+            }}
+          >
+            <div>
+              <span className="inline-block text-[11px] font-[family-name:var(--font-jakarta)] font-bold uppercase tracking-widest text-[#FFC107] mb-1">
+                Cohorte Février – Mars 2027 · Places limitées
+              </span>
+              <p className="font-[family-name:var(--font-jakarta)] font-bold text-white text-base md:text-lg">
+                Formation pratique Culture de Gingembre à Abomey-Calavi (IITA)
+              </p>
+              <p className="text-xs md:text-sm text-[#8A8A8A] mt-0.5">
+                4 sessions au choix · Fiches techniques incluses · 11 000 FCFA en 3 tranches
+              </p>
+            </div>
+            <Link
+              href="/fare/inscription/"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs md:text-sm font-[family-name:var(--font-jakarta)] font-bold shrink-0 transition-transform duration-200 hover:scale-105"
+              style={{
+                background: "linear-gradient(135deg, #FFC107, #FFD54F)",
+                color: "#111111",
+              }}
+            >
+              S&apos;inscrire au Programme FARE →
+            </Link>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );

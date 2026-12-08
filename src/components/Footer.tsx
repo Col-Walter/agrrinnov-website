@@ -35,6 +35,7 @@ const navLinks = [
 const serviceLinks = [
   { label: "DiARIS", href: "/diaris/", color: "#1FA34A" },
   { label: "FARE", href: "/fare/", color: "#FFC107" },
+  { label: "Formation Gingembre (FARE)", href: "/fare/inscription/", color: "#FFC107" },
   { label: "Advisory", href: "/advisory/", color: "#FF6A00" },
 ];
 
